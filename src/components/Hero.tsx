@@ -57,7 +57,7 @@ export default function Hero() {
           variants={navVariants}
           initial="hidden"
           animate="visible"
-          className="flex items-center justify-center pt-4 sm:pt-6 px-4 sm:px-8 gap-2 sm:gap-3"
+          className="flex items-center justify-center pt-4 sm:pt-6 px-4 sm:px-8"
         >
           {/* Left logo pill */}
           <div
@@ -66,23 +66,10 @@ export default function Hero() {
             <Logo />
           </div>
 
-          {/* Right nav links pill */}
-          <div
-            className="flex items-center gap-4 sm:gap-10 rounded-xl px-4 sm:px-8 py-2.5 sm:py-3 bg-[#EDEDED] dark:bg-[#1c1c1f]"
-          >
-            {['Story', 'Products', 'Help', 'Support'].map((item) => (
-              <a
-                key={item}
-                href="#"
-                className="text-[12px] sm:text-[14px] font-medium text-gray-700 hover:text-gray-900 dark:text-gray-300 dark:hover:text-gray-100 transition-colors duration-200"
-              >
-                {item}
-              </a>
-            ))}
-          </div>
+
         </motion.nav>
 
-        {/* Hero content (bottom-left) */}
+        {/* Hero content (bottom-left) — About Me */}
         <div className="flex-1 flex items-end pb-10 sm:pb-16 lg:pb-20 px-6 sm:px-12 md:px-20 lg:px-28">
           <motion.div
             className="max-w-xs"
@@ -90,45 +77,18 @@ export default function Hero() {
             initial="hidden"
             animate="visible"
           >
-            {/* Badge */}
-            <motion.a
-              href="#"
-              variants={heroItemVariants}
-              className="inline-flex items-center gap-1.5 text-[11.5px] font-medium text-blue-500 hover:text-blue-600 transition-colors mb-3 group"
-            >
-              Seen on Shark Tank in India
-              <span className="inline-block transition-transform duration-200 group-hover:translate-x-0.5">
-                →
-              </span>
-            </motion.a>
-
-            {/* Headline */}
-            <motion.h1
+            <motion.h2
               variants={heroItemVariants}
               className="text-[1.5rem] sm:text-[1.75rem] leading-[1.15] font-medium text-gray-900 dark:text-gray-100 tracking-tight mb-3"
             >
-              Simple, smart prosthetics made for people who keep fighting.
-            </motion.h1>
-
-            {/* Subtext */}
+              About Me
+            </motion.h2>
             <motion.p
               variants={heroItemVariants}
-              className="text-[13px] text-gray-400 dark:text-gray-500 font-normal mb-3"
+              className="text-[13px] text-gray-400 dark:text-gray-300 font-normal"
             >
-              Reclaim your movement now.
+              Software engineer passionate about building beautiful web experiences.
             </motion.p>
-
-            {/* CTA */}
-            <motion.a
-              href="#"
-              variants={heroItemVariants}
-              className="inline-flex items-center gap-2 text-[13px] font-medium text-blue-500 border border-blue-400 rounded-full px-5 py-2.5 hover:bg-blue-500 hover:text-white hover:border-blue-500 dark:border-blue-500/60 dark:hover:border-blue-500 transition-all duration-200 group"
-            >
-              Try a free fitting
-              <span className="transition-transform duration-200 group-hover:translate-x-0.5">
-                →
-              </span>
-            </motion.a>
           </motion.div>
         </div>
       </div>
